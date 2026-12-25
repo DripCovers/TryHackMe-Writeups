@@ -7,6 +7,7 @@ A collection of my TryHackMe walkthroughs documenting cybersecurity methodologie
 | Room | Topics | Writeup |
 | --- | --- | --- |
 | Authentication Bypass | Username enumeration, authentication logic flaws, cookie tampering, hashing and encoding | [Read writeup](Web-Pentesting/Authentication-Bypass/README.md) |
+| Cryptography Basics | Cryptographic terminology, Caesar cipher, symmetric encryption | [Read writeup](Web-Pentesting/Cryptography-Basics/README.md) |
 
 All writeups relate to authorized TryHackMe training environments. Attempt the rooms yourself before reading.
 
